@@ -1,76 +1,101 @@
 # Search Queries for Job Scraper
 
-<!-- SETUP: Customize these queries based on your skills, target roles, and location -->
+<!-- SETUP: Role titles, skills, and query categories are personalized by running /setup -->
 
 ## Search Sites
 
-<!-- SETUP: Replace this list with the job portals for your market. Examples below are for the Danish market. -->
+### Primary — Montréal / Québec / Canada
 
-Primary:
-- **linkedin.com/jobs** - LinkedIn job listings (filter: your country / your city)
-- **[YOUR_PRIMARY_JOB_BOARD]** - e.g. jobindex.dk (DK), seek.com.au (AU), indeed.com, glassdoor.com
-- **[YOUR_SECTOR_JOB_BOARD]** - e.g. karriere.dk for engineering/science (DK), workindenmark.dk for English-language roles in DK
+- **linkedin.com/jobs** — principal réseau pro, très actif pour la tech à Montréal
+- **indeed.ca** — plus grande agrégation d'offres au Canada (EN + FR)
+- **jobillico.com** — portail québécois majeur, offres FR/EN, fort en tech et ingénierie
+- **jobboom.com** — portail québécois, fort en tech, finance, ingénierie
+- **ca.glassdoor.com** — offres + avis entreprises, utile pour évaluer la culture
+- **emploiquebec.gouv.qc.ca** — portail officiel du gouvernement du Québec
 
-Secondary (company career pages via Google):
-- Direct Google searches with `site:` filters for known target companies
+### Secondary — Secteurs spécialisés
+
+- **espace.ca** — postes en TI et technologies à Montréal
+- **technojobs.ca** — rôles techniques Canada
+- **workopolis.com** — marché canadien général
+- **monster.ca** — couverture nationale
+
+### Company career pages (via Google)
+
+- Recherches `site:<company>.com/careers Montréal` pour les employeurs cibles
+
+---
 
 ## Query Categories
 
-Queries are grouped by priority. Each query should be combined with your location terms (e.g. "Copenhagen", "Sjælland", "Hovedstaden") where the site supports it.
+<!-- SETUP: Replace [PLACEHOLDERS] with your actual role titles and skills after running /setup -->
+<!-- Each query exists in both French and English — run both for full market coverage -->
 
 ### Priority 1: [YOUR_PRIMARY_ROLE_TYPE]
 
-These match your strongest and most desired career direction.
+Correspond à votre direction de carrière principale.
 
 ```
-site:jobindex.dk "[YOUR_PRIMARY_JOB_TITLE]" [YOUR_CITY]
-site:jobindex.dk "[YOUR_KEY_SKILL]" [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_PRIMARY_JOB_TITLE]" [YOUR_COUNTRY]
+site:linkedin.com/jobs "[YOUR_PRIMARY_JOB_TITLE]" Montreal
+site:linkedin.com/jobs "[YOUR_PRIMARY_JOB_TITLE]" Montréal
+site:indeed.ca "[YOUR_PRIMARY_JOB_TITLE]" Montréal Québec
+site:jobillico.com "[YOUR_PRIMARY_JOB_TITLE]" Montréal
+site:jobboom.com "[YOUR_KEY_SKILL]" Montréal
 ```
 
 ### Priority 2: [YOUR_DOMAIN_EXPERTISE]
 
-These match your domain expertise.
+Correspond à votre expertise de domaine.
 
 ```
-site:jobindex.dk [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] OR [YOUR_REGION]
-site:jobindex.dk [YOUR_DOMAIN_KEYWORD_2] [YOUR_COUNTRY]
-site:linkedin.com/jobs [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] [YOUR_COUNTRY]
+site:linkedin.com/jobs [YOUR_DOMAIN_KEYWORD_1] Montreal Canada
+site:indeed.ca [YOUR_DOMAIN_KEYWORD_1] Montréal
+site:indeed.ca [YOUR_DOMAIN_KEYWORD_2] Québec
+site:jobillico.com [YOUR_DOMAIN_KEYWORD_1]
 ```
 
 ### Priority 3: [YOUR_ADJACENT_ROLE_TYPE]
 
-Adjacent roles you could pivot into.
+Rôles adjacents vers lesquels vous pourriez pivoter.
 
 ```
-site:jobindex.dk "[YOUR_ADJACENT_TITLE_1]" [YOUR_KEY_SKILL] [YOUR_CITY]
-site:jobindex.dk "[YOUR_ADJACENT_TITLE_2]" [YOUR_KEY_SKILL] [YOUR_CITY]
+site:linkedin.com/jobs "[YOUR_ADJACENT_TITLE_1]" Montreal
+site:indeed.ca "[YOUR_ADJACENT_TITLE_2]" Montréal
+site:jobillico.com "[YOUR_ADJACENT_TITLE_1]" [YOUR_KEY_SKILL]
 ```
 
-### Priority 4: Broader Technical / Consulting
-
-Wider net for general technical roles.
+### Priority 4: Filet large — technique / conseil
 
 ```
-site:jobindex.dk [YOUR_KEY_SKILL] developer [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_KEY_SKILL] developer" [YOUR_CITY]
-site:jobindex.dk "technical consultant" [YOUR_DOMAIN] [YOUR_CITY]
+site:linkedin.com/jobs "[YOUR_KEY_SKILL]" developer Montreal
+site:indeed.ca "consultant technique" [YOUR_DOMAIN] Montréal
+site:jobboom.com [YOUR_KEY_SKILL] Montréal
 ```
+
+---
 
 ## Location Filter
 
-When evaluating results, verify the job location is within reasonable commute distance from your home. Define acceptable areas:
-- [YOUR_CITY] and surrounding areas
-- [ACCEPTABLE_AREA_1]
-- [ACCEPTABLE_AREA_2]
-- [BORDERLINE_AREA] (borderline - ~X min by transit)
-- [TOO_FAR_AREA] (too far)
+Évaluer la localisation de chaque offre par rapport au domicile. Niveaux d'acceptabilité :
+
+| Niveau | Zones |
+|--------|-------|
+| **Idéal** | Montréal (île), arrondissements centraux, télétravail partiel ou complet |
+| **Acceptable** | Laval, Longueuil, Rive-Sud, Rive-Nord (Brossard, Saint-Bruno, Terrebonne) |
+| **Limite** | Couronne nord/sud éloignée (~60+ min en transports) |
+| **Trop loin** | Québec, Ottawa, Toronto sans relocalisation |
+| **Relocalisation requise** | REFUS automatique (deal-breaker) |
+
+**Langues :** Les offres peuvent être en français, en anglais, ou bilingues. Ne pas filtrer par langue — le CV est toujours en anglais, la lettre de motivation suit la langue de l'offre.
+
+---
 
 ## Date Filter
 
-Only include jobs posted within the last 14 days, or with an application deadline that has not yet passed. If a posting date cannot be determined, include it but flag as "date unknown".
+N'inclure que les offres publiées dans les **14 derniers jours**, ou dont la date limite n'est pas encore passée. Si la date de publication est inconnue, inclure l'offre en la marquant « date inconnue ».
+
+---
 
 ## Adapting Queries
 
-If the user specifies a focus area, select queries from the matching category and also generate 2-3 custom queries for that focus. For example:
-- "/scrape [focus_area]" -> relevant category queries + custom focus-specific queries
+Si l'utilisateur précise un domaine de recherche (ex. `/scrape data science`), utiliser les requêtes de la catégorie correspondante et générer 2-3 requêtes supplémentaires ciblées. Toujours lancer les variantes FR et EN pour maximiser la couverture du marché montréalais.

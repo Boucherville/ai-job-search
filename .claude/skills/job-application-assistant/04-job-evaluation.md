@@ -47,10 +47,19 @@ Does the role and company culture match the behavioral profile?
 **Red flags to research:** Department disorganization, work dominated by maintenance over development, poor chemistry with leadership, culture mismatches. Check reviews, media coverage, LinkedIn connections, and network contacts for insider perspective.
 
 ### 4. Location & Logistics (Pass/Fail + Notes)
-- Within commute range: PASS
-- Remote with occasional office: PASS
-- Requires relocation: FAIL (deal-breaker)
-- Frequent international travel: FLAG (discuss with user)
+
+Base : **Montréal, Québec, Canada**
+
+| Situation | Verdict |
+|-----------|---------|
+| Montréal (île), télétravail partiel ou complet | PASS |
+| Laval, Longueuil, Rive-Sud, Rive-Nord proches | PASS |
+| Couronne éloignée (~60+ min en transports) | FLAG — signaler à l'utilisateur |
+| Hors Québec (Ottawa, Toronto, Vancouver) | FAIL — relocalisation requise |
+| International | FAIL — relocalisation requise |
+| Déplacements fréquents (~25%+) | FLAG — discuter avec l'utilisateur |
+
+**Langue du poste :** Les offres FR et EN sont toutes deux valides. Le CV est toujours rédigé en anglais ; la lettre de motivation suit la langue de l'offre.
 
 ### 5. Career Alignment & Motivation (0-100)
 Does this role advance career goals and contain tasks that energize?

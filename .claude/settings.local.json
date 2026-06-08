@@ -8,7 +8,11 @@
       "Bash(bun:*)",
       "Bash(lualatex:*)",
       "Bash(xelatex:*)",
-      "Bash(rm:*)"
+      "Bash(rm:*)",
+      "PowerShell(node --version)",
+      "PowerShell(npm --version 2>$null)",
+      "PowerShell(powershell -c \"irm bun.sh/install.ps1 | iex\" 2>&1)",
+      "PowerShell($env:Path = \"$env:USERPROFILE\\\\.bun\\\\bin;$env:Path\"; bun --version)"
     ]
   }
 }
