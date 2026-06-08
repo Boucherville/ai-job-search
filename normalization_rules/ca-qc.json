@@ -1,0 +1,6 @@
+{
+  "country": "CA",
+  "currency": "CAD",
+  "company_suffixes": ["inc", "inc.", "ltée", "ltee", "ltée.", "incorporated", "corp", "corp."],
+  "city_aliases": {"montreal": "Montréal", "quebec city": "Québec"}
+}

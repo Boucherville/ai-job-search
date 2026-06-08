@@ -57,6 +57,15 @@ def load_data():
         return json.load(f)
 
 
+def load_normalization_rules(locale: str):
+    rules_file = Path(__file__).parent / ".." / "normalization_rules" / f"{locale}.json"
+    try:
+        with open(rules_file, "r", encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return None
+
+
 def normalize(s):
     """Normalize string for robust fuzzy matching."""
     s = s.lower().strip()
@@ -233,13 +242,28 @@ def format_entry(entry, metadata):
 
 def main():
     parser = argparse.ArgumentParser(description="Salary Benchmark Lookup")
+    parser.add_argument("--locale", help="Locale code to apply normalization rules (e.g. ca-qc)")
     parser.add_argument("company", nargs="?", help="Company name to search for")
     parser.add_argument("--city", help="Filter by city name")
     parser.add_argument("--json", action="store_true", help="Output as JSON")
     parser.add_argument("--list-all", action="store_true", help="List all companies")
     args = parser.parse_args()
-
     data = load_data()
+    # Load locale-specific normalization rules if requested
+    locale_rules = None
+    if getattr(args, "locale", None):
+        locale_rules = load_normalization_rules(args.locale)
+        if locale_rules:
+            # Merge company suffixes into STRIP_PATTERNS
+            suffixes = locale_rules.get("company_suffixes", [])
+            for s in suffixes:
+                # simple word boundary pattern
+                pat = r"\b" + re.escape(s.lower()) + r"\b"
+                if pat not in STRIP_PATTERNS:
+                    STRIP_PATTERNS.insert(0, pat)
+            # Optionally set currency metadata
+            if "currency" in locale_rules:
+                data.setdefault("metadata", {})["currency"] = locale_rules.get("currency")
     metadata = data.get("metadata", {})
     companies = data.get("companies", [])
 

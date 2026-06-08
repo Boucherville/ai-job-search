@@ -313,7 +313,7 @@ Ask about:
 - **Key skills as search terms:** "Which of your skills are most likely to appear in job postings?" Pick 3-5 that are distinctive and searchable.
 - **Target companies (optional):** "Are there specific companies you'd like to monitor for openings?"
 - **Geographic scope:** "Which cities or regions should I search in? How far are you willing to commute?" Use this to define the location filter tiers (ideal, acceptable, borderline, too far).
-- **Job portals:** "The framework includes tools for Danish job portals (Jobindex, Jobbank, Jobdanmark, Jobnet). Are these the right ones for you, or do you use other sites?" Note: if the user is outside Denmark, acknowledge that the built-in CLI tools are Denmark-specific and suggest they can add their own portal integrations or rely on LinkedIn/Google site-searches.
+- **Job portals:** "Which job portals do you use? For example: LinkedIn, Indeed, Glassdoor, or local boards like jobindex.dk (Denmark), seek.com.au (Australia), or Stepstone (Germany)." Note: the framework includes CLI tools for Danish portals (Jobindex, Jobbank, Jobdanmark, Jobnet). If the user is outside Denmark or wants to use other portals, fall back to LinkedIn/Google site-search queries and note in `search-queries.md` that local CLI tools would need to be added for those portals.
 
 **Important:** Also suggest role types the user may not have considered, based on their skill profile. For example:
 - If they have strong Python + domain expertise: "Have you considered roles like 'Technical Consultant' or 'Solutions Engineer' in your domain?"

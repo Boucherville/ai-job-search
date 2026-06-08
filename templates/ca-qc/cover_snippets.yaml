@@ -1,0 +1,5 @@
+snippets:
+  salutation_fr: "Madame, Monsieur"
+  salutation_en: "Dear Hiring Manager"
+  opening_fr: "Je souhaite postuler au poste de {role} chez {company}."
+  opening_en: "I am writing to apply for the {role} position at {company}."

@@ -1,0 +1,10 @@
+# Sample search queries for Québec (fr / en)
+queries:
+  - name: "Software Engineer - Montréal - FR"
+    lang: "fr"
+    query: "développeur logiciel Montréal"
+    sites: ["emploi_quebec", "jobboom", "indeed"]
+  - name: "Software Engineer - Montréal - EN"
+    lang: "en"
+    query: "software engineer Montreal"
+    sites: ["emploi_quebec", "indeed", "linkedin"]

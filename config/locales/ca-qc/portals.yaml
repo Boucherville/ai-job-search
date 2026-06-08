@@ -1,0 +1,12 @@
+# Portal adapter mapping for ca-qc
+portals:
+  - key: "emploi_quebec"
+    adapter: "emploi_quebec"
+    label: "Emploi-Québec"
+    base_url: "https://www.emploiquebec.gouv.qc.ca"
+    languages: ["fr","en"]
+  - key: "indeed"
+    adapter: "indeed"
+    label: "Indeed Canada"
+    base_url: "https://ca.indeed.com"
+    languages: ["fr","en"]

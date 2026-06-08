@@ -4,12 +4,12 @@
 
 ## Search Sites
 
-Primary (Danish job market):
-- **jobindex.dk** - largest Danish job board
-- **linkedin.com/jobs** - LinkedIn job listings (filter: Denmark / your city)
-- **karriere.dk** - IDA's job board (engineering/science roles)
-- **jobfinder.dk** - another major Danish job board
-- **akademikernes.dk** - academic union job board
+<!-- SETUP: Replace this list with the job portals for your market. Examples below are for the Danish market. -->
+
+Primary:
+- **linkedin.com/jobs** - LinkedIn job listings (filter: your country / your city)
+- **[YOUR_PRIMARY_JOB_BOARD]** - e.g. jobindex.dk (DK), seek.com.au (AU), indeed.com, glassdoor.com
+- **[YOUR_SECTOR_JOB_BOARD]** - e.g. karriere.dk for engineering/science (DK), workindenmark.dk for English-language roles in DK
 
 Secondary (company career pages via Google):
 - Direct Google searches with `site:` filters for known target companies
